@@ -1,6 +1,6 @@
 ```{=html}
 <!-- Renseigner le total relevé dans Miro et la date au format AAAA-MM-JJ. -->
-<section class="clip-noel" data-points="0" data-maj="2026-11-25" aria-label="Compteur du défi de Noël ASTÉRIE">
+<section class="clip-noel" data-points="43" data-maj="2026-12-08" aria-label="Compteur du défi de Noël ASTÉRIE">
   <div class="clip-noel-scene" aria-hidden="true">
     <div class="clip-noel-snow"></div>
     <div class="clip-noel-route"><i></i><i></i><i></i></div>
